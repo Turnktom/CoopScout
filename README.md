@@ -13,7 +13,7 @@ ask for most. CoopScout will answer that with data.
 
 ## Plan
 
-- [ ] Skill matching
+- [X] Skill matching
 - [ ] SQLite database
 - [ ] Postings from Greenhouse, Lever and Ashby
 - [ ] REST API with FastAPI
@@ -22,4 +22,4 @@ ask for most. CoopScout will answer that with data.
 
 ## Status
 
-Just started. Nothing runs yet.
+Skill matching is done, and the Database is being finalized.
